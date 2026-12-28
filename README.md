@@ -7,7 +7,6 @@ I'm interested in **embedded systems, firmware, electrical engineering, and comp
 ## Currently working on
 
 - **Wayne State Robotics Club (since August 2026):** Researching absolute encoders for a robot's swerve-drive system and learning the STM32H755ZI platform and C as part of a planned migration from Arduino.
-- **Multicycle MIPS processor (expected November 2026):** Working on the conceptual ALU and main datapath design. The course project will involve a Verilog implementation of the required MIPS instruction set and an original custom instruction. *Implementation and verification are still in progress.*
 
 ## Selected projects
 
@@ -23,9 +22,3 @@ I'm interested in **embedded systems, firmware, electrical engineering, and comp
 - **Embedded and digital hardware:** TM4C123GH6PM, Nexys A7 FPGA, digital logic, finite-state machines; currently learning STM32H755ZI development and multicycle MIPS design
 - **Development tools:** Vivado, Keil µVision, STM32CubeIDE, Multisim, MATLAB/Simulink, Git/GitHub, KiCad
 - **Lab and prototyping:** Oscilloscope, function generator, digital multimeter, DC power supply, breadboarding, soldering
-
-## Background
-
-Before focusing on engineering coursework full-time, I worked at Porsche Detroit North (2021–September 2026), including as a Certified Brand Ambassador. That experience strengthened my technical communication, customer-facing problem-solving, and ability to explain complex systems.
-
-I'm documenting both completed hardware projects and the engineering work I'm learning through coursework and robotics.
